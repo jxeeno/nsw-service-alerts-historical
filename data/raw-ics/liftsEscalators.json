@@ -575,6 +575,88 @@
   },
   {
     "type": "infrastructure",
+    "id": "ems-82530",
+    "version": 1,
+    "priority": "low",
+    "timestamps": {
+      "creation": "2026-11-28T04:30:00Z",
+      "lastModification": "2026-11-28T04:30:00Z",
+      "availability": {
+        "from": "2026-11-21T07:20:00Z",
+        "isOpenEnd": true,
+        "to": "2500-12-31T00:00:00Z"
+      },
+      "validity": [
+        {
+          "from": "2026-11-28T04:30:00Z",
+          "isOpenEnd": true,
+          "to": "2500-12-31T00:00:00Z"
+        }
+      ],
+      "expiration": "2506-01-05T19:21:59Z"
+    },
+    "infoLinks": [
+      {
+        "urlText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
+        "url": "https://transportnsw.info/alerts/details#/ems-82530",
+        "content": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service.",
+        "subtitle": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
+        "smsText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
+        "speechText": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service."
+      }
+    ],
+    "properties": {
+      "announcementType": "liftsEscalators",
+      "publishToAreas": "1",
+      "appliesTo": "departingArriving",
+      "producerRef": "MENTZ-EMS",
+      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
+      "messageRef": "13f5678d-d93c-575c-be8d-4ce399e53e77",
+      "EquipmentReason": "liftFailure",
+      "publisher": "ems.comm.addinfo",
+      "stopIDglobalID": "228520",
+      "providerCode": "TfNSW",
+      "smsText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
+      "speechText": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service."
+    },
+    "affected": {
+      "stops": [
+        {
+          "id": "228520",
+          "isGlobalId": true,
+          "name": "Cardiff Station",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:95331021:1",
+            "name": "Cardiff",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "10101157"
+          }
+        }
+      ],
+      "Infrastructures": [
+        {
+          "name": "228520:L1181",
+          "status": "INACTIVE",
+          "type": "ELEVATOR",
+          "infrastructureIds": [
+            {
+              "provider": "osm",
+              "id": "7347167907"
+            }
+          ]
+        }
+      ]
+    },
+    "urlText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
+    "url": "https://transportnsw.info/alerts/details#/ems-82530",
+    "content": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service.",
+    "subtitle": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available"
+  },
+  {
+    "type": "infrastructure",
     "id": "ems-82528",
     "version": 1,
     "priority": "low",
@@ -818,88 +900,6 @@
     "url": "https://transportnsw.info/alerts/details#/ems-82512",
     "content": "At Ingleburn Station Lift 1 between the footbridge, Platform 2 and Ingleburn Rd is temporarily out of service.\n\nIf you need help, ask staff or phone 02 4629 0845.",
     "subtitle": "Ingleburn Station Lift 1 between the footbridge, Platform 2 and Ingleburn Rd is not available"
-  },
-  {
-    "type": "infrastructure",
-    "id": "ems-82530",
-    "version": 1,
-    "priority": "low",
-    "timestamps": {
-      "creation": "2026-11-28T04:30:00Z",
-      "lastModification": "2026-11-28T04:30:00Z",
-      "availability": {
-        "from": "2026-11-21T07:20:00Z",
-        "isOpenEnd": true,
-        "to": "2500-12-31T00:00:00Z"
-      },
-      "validity": [
-        {
-          "from": "2026-11-28T04:30:00Z",
-          "isOpenEnd": true,
-          "to": "2500-12-31T00:00:00Z"
-        }
-      ],
-      "expiration": "2506-01-05T19:21:59Z"
-    },
-    "infoLinks": [
-      {
-        "urlText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
-        "url": "https://transportnsw.info/alerts/details#/ems-82530",
-        "content": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service.",
-        "subtitle": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
-        "smsText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
-        "speechText": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service."
-      }
-    ],
-    "properties": {
-      "announcementType": "liftsEscalators",
-      "publishToAreas": "1",
-      "appliesTo": "departingArriving",
-      "producerRef": "MENTZ-EMS",
-      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
-      "messageRef": "13f5678d-d93c-575c-be8d-4ce399e53e77",
-      "EquipmentReason": "liftFailure",
-      "publisher": "ems.comm.addinfo",
-      "stopIDglobalID": "228520",
-      "providerCode": "TfNSW",
-      "smsText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
-      "speechText": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service."
-    },
-    "affected": {
-      "stops": [
-        {
-          "id": "228520",
-          "isGlobalId": true,
-          "name": "Cardiff Station",
-          "type": "stop",
-          "parent": {
-            "id": "placeID:95331021:1",
-            "name": "Cardiff",
-            "type": "locality"
-          },
-          "properties": {
-            "stopId": "10101157"
-          }
-        }
-      ],
-      "Infrastructures": [
-        {
-          "name": "228520:L1181",
-          "status": "INACTIVE",
-          "type": "ELEVATOR",
-          "infrastructureIds": [
-            {
-              "provider": "osm",
-              "id": "7347167907"
-            }
-          ]
-        }
-      ]
-    },
-    "urlText": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available",
-    "url": "https://transportnsw.info/alerts/details#/ems-82530",
-    "content": "At Cardiff Station Lift 1 between the footbridge and Platform 1/2 is temporarily out of service.",
-    "subtitle": "Cardiff Station Lift 1 between the footbridge and Platform 1/2 is not available"
   },
   {
     "type": "infrastructure",
