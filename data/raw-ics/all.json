@@ -950,21 +950,174 @@
     "subtitle": "Not stopping at"
   },
   {
-    "type": "tripMessage",
-    "id": "acfd37d675e7778abc8bf16821c0e9c55e5de10b",
-    "version": 1,
+    "type": "lineInfo",
+    "id": "ems-83012",
+    "version": 10516,
     "priority": "normal",
     "timestamps": {
-      "creation": "2026-12-06T19:21:00Z",
-      "lastModification": "2026-12-06T19:21:00Z",
+      "creation": "2026-12-06T13:51:00Z",
+      "lastModification": "2026-12-06T16:46:00Z",
       "availability": {
-        "from": "2026-12-06T19:21:00Z",
+        "from": "2026-12-06T14:00:00Z",
+        "to": "2026-12-07T09:00:00Z"
+      },
+      "validity": [
+        {
+          "from": "2026-12-06T18:00:00Z",
+          "to": "2026-12-07T09:00:00Z"
+        }
+      ],
+      "expiration": "2026-12-07T09:00:59Z"
+    },
+    "infoLinks": [
+      {
+        "urlText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
+        "url": "https://transportnsw.info/alerts/details#/ems-83012",
+        "content": "<div>Due to operational requirements, this service will be a road coach between Brisbane and Grafton.</div>",
+        "subtitle": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
+        "smsText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
+        "speechText": "Due to operational requirements, this service will be a road coach between Brisbane and Grafton."
+      }
+    ],
+    "properties": {
+      "announcementType": "serviceChange",
+      "publishToAreas": "1",
+      "producerRef": "MENTZ-EMS",
+      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
+      "messageRef": "a2fa53d1-2ae7-566f-85b8-e60282418641",
+      "AlertCause": "unknown",
+      "publisher": "ems.comm.addinfo",
+      "providerCode": "TfNSW",
+      "smsText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
+      "speechText": "Due to operational requirements, this service will be a road coach between Brisbane and Grafton."
+    },
+    "affected": {
+      "lines": [
+        {
+          "id": "nsw:76032: :R:",
+          "destination": {
+            "name": "Central Station, Sydney",
+            "type": "stop"
+          },
+          "name": "Regional Trains and Coaches Network 32",
+          "number": "32",
+          "description": "Brisbane (Roma Street) to Central",
+          "product": {
+            "id": 3,
+            "class": 1,
+            "iconId": 1
+          },
+          "operator": {
+            "id": "NSWTTLT",
+            "name": "NSW TrainLink"
+          },
+          "iconId": 3
+        }
+      ]
+    },
+    "urlText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
+    "url": "https://transportnsw.info/alerts/details#/ems-83012",
+    "content": "<div>Due to operational requirements, this service will be a road coach between Brisbane and Grafton.</div>",
+    "subtitle": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026"
+  },
+  {
+    "type": "infrastructure",
+    "id": "ems-82965",
+    "version": 2,
+    "priority": "low",
+    "timestamps": {
+      "creation": "2026-12-05T11:03:00Z",
+      "lastModification": "2026-12-05T11:03:00Z",
+      "availability": {
+        "from": "2026-11-28T13:53:00Z",
         "isOpenEnd": true,
         "to": "2500-12-31T00:00:00Z"
       },
       "validity": [
         {
-          "from": "2026-12-06T19:21:00Z",
+          "from": "2026-12-05T11:03:00Z",
+          "isOpenEnd": true,
+          "to": "2500-12-31T00:00:00Z"
+        }
+      ],
+      "expiration": "2506-01-13T01:54:59Z"
+    },
+    "infoLinks": [
+      {
+        "urlText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
+        "url": "https://transportnsw.info/alerts/details#/ems-82965",
+        "content": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212.",
+        "subtitle": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
+        "smsText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
+        "speechText": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212."
+      }
+    ],
+    "properties": {
+      "announcementType": "liftsEscalators",
+      "publishToAreas": "1",
+      "appliesTo": "departingArriving",
+      "producerRef": "MENTZ-EMS",
+      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
+      "messageRef": "58a0b02c-6a09-5e41-851c-4ea0679640ff",
+      "EquipmentReason": "liftFailure",
+      "publisher": "ems.comm.addinfo",
+      "stopIDglobalID": "214810",
+      "providerCode": "TfNSW",
+      "smsText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
+      "speechText": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212."
+    },
+    "affected": {
+      "stops": [
+        {
+          "id": "214810",
+          "isGlobalId": true,
+          "name": "Blacktown Station",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:95308005:1",
+            "name": "Blacktown",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "10101235"
+          }
+        }
+      ],
+      "Infrastructures": [
+        {
+          "name": "214810:L194",
+          "status": "INACTIVE",
+          "type": "ELEVATOR",
+          "infrastructureIds": [
+            {
+              "provider": "osm",
+              "id": "9252101712"
+            }
+          ]
+        }
+      ]
+    },
+    "urlText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
+    "url": "https://transportnsw.info/alerts/details#/ems-82965",
+    "content": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212.",
+    "subtitle": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available"
+  },
+  {
+    "type": "tripMessage",
+    "id": "acfd37d675e7778abc8bf16821c0e9c55e5de10b",
+    "version": 568,
+    "priority": "normal",
+    "timestamps": {
+      "creation": "2026-12-06T19:21:00Z",
+      "lastModification": "2026-12-06T19:30:00Z",
+      "availability": {
+        "from": "2026-12-06T19:30:00Z",
+        "isOpenEnd": true,
+        "to": "2500-12-31T00:00:00Z"
+      },
+      "validity": [
+        {
+          "from": "2026-12-06T19:30:00Z",
           "isOpenEnd": true,
           "to": "2500-12-31T00:00:00Z"
         }
@@ -1400,372 +1553,6 @@
                   "name": "Central Station",
                   "type": "stop",
                   "arrivalTimePlanned": "2026-12-06T19:47:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101100"
-                  }
-                }
-              ]
-            },
-            {
-              "tripCode": 304,
-              "realtimeTripId": "W710.959.152.12.D.6.92909244",
-              "trainNumber": "304",
-              "departureTimePlannedJourneyOrigin": "2026-12-06T16:56:00Z",
-              "stops": [
-                {
-                  "id": "278610",
-                  "isGlobalId": true,
-                  "name": "Mount Victoria Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T16:56:00Z",
-                  "parent": {
-                    "name": "Mount Victoria",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101271"
-                  }
-                },
-                {
-                  "id": "278510",
-                  "isGlobalId": true,
-                  "name": "Blackheath Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:03:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:02:00Z",
-                  "parent": {
-                    "name": "Blackheath",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101270"
-                  }
-                },
-                {
-                  "id": "278030",
-                  "isGlobalId": true,
-                  "name": "Medlow Bath Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:09:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:08:00Z",
-                  "parent": {
-                    "name": "Medlow Bath",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101269"
-                  }
-                },
-                {
-                  "id": "278020",
-                  "isGlobalId": true,
-                  "name": "Katoomba Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:16:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:15:00Z",
-                  "parent": {
-                    "name": "Katoomba",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101268"
-                  }
-                },
-                {
-                  "id": "278010",
-                  "isGlobalId": true,
-                  "name": "Leura Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:19:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:19:00Z",
-                  "parent": {
-                    "name": "Leura",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101267"
-                  }
-                },
-                {
-                  "id": "278210",
-                  "isGlobalId": true,
-                  "name": "Wentworth Falls Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:25:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:24:00Z",
-                  "parent": {
-                    "name": "Wentworth Falls",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101266"
-                  }
-                },
-                {
-                  "id": "278410",
-                  "isGlobalId": true,
-                  "name": "Bullaburra Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:31:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:30:00Z",
-                  "parent": {
-                    "name": "Bullaburra",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101265"
-                  }
-                },
-                {
-                  "id": "278310",
-                  "isGlobalId": true,
-                  "name": "Lawson Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:34:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:33:00Z",
-                  "parent": {
-                    "name": "Lawson",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101264"
-                  }
-                },
-                {
-                  "id": "277910",
-                  "isGlobalId": true,
-                  "name": "Hazelbrook Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:37:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:37:00Z",
-                  "parent": {
-                    "name": "Hazelbrook",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101263"
-                  }
-                },
-                {
-                  "id": "277810",
-                  "isGlobalId": true,
-                  "name": "Woodford Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:41:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:41:00Z",
-                  "parent": {
-                    "name": "Woodford",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101262"
-                  }
-                },
-                {
-                  "id": "277820",
-                  "isGlobalId": true,
-                  "name": "Linden Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:46:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:45:00Z",
-                  "parent": {
-                    "name": "Linden",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101261"
-                  }
-                },
-                {
-                  "id": "277610",
-                  "isGlobalId": true,
-                  "name": "Faulconbridge Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:51:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:50:00Z",
-                  "parent": {
-                    "name": "Faulconbridge",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101260"
-                  }
-                },
-                {
-                  "id": "277720",
-                  "isGlobalId": true,
-                  "name": "Springwood Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:55:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:54:00Z",
-                  "parent": {
-                    "name": "Springwood",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101259"
-                  }
-                },
-                {
-                  "id": "277710",
-                  "isGlobalId": true,
-                  "name": "Valley Heights Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T17:58:00Z",
-                  "arrivalTimePlanned": "2026-12-06T17:58:00Z",
-                  "parent": {
-                    "name": "Valley Heights",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101258"
-                  }
-                },
-                {
-                  "id": "277420",
-                  "isGlobalId": true,
-                  "name": "Warrimoo Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:02:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:02:00Z",
-                  "parent": {
-                    "name": "Warrimoo",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101257"
-                  }
-                },
-                {
-                  "id": "277410",
-                  "isGlobalId": true,
-                  "name": "Blaxland Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:06:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:05:00Z",
-                  "parent": {
-                    "name": "Blaxland",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101256"
-                  }
-                },
-                {
-                  "id": "277310",
-                  "isGlobalId": true,
-                  "name": "Glenbrook Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:11:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:10:00Z",
-                  "parent": {
-                    "name": "Glenbrook",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101255"
-                  }
-                },
-                {
-                  "id": "275030",
-                  "isGlobalId": true,
-                  "name": "Lapstone Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:15:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:14:00Z",
-                  "parent": {
-                    "name": "Lapstone",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101254"
-                  }
-                },
-                {
-                  "id": "275020",
-                  "isGlobalId": true,
-                  "name": "Emu Plains Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:22:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:22:00Z",
-                  "parent": {
-                    "name": "Emu Plains",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101253"
-                  }
-                },
-                {
-                  "id": "275010",
-                  "isGlobalId": true,
-                  "name": "Penrith Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:26:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:25:00Z",
-                  "parent": {
-                    "name": "Penrith",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101252"
-                  }
-                },
-                {
-                  "id": "214810",
-                  "isGlobalId": true,
-                  "name": "Blacktown Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:42:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:42:00Z",
-                  "parent": {
-                    "name": "Blacktown",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101235"
-                  }
-                },
-                {
-                  "id": "215020",
-                  "isGlobalId": true,
-                  "name": "Parramatta Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:52:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:51:00Z",
-                  "parent": {
-                    "name": "Parramatta",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101229"
-                  }
-                },
-                {
-                  "id": "213510",
-                  "isGlobalId": true,
-                  "name": "Strathfield Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:04:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:03:00Z",
-                  "parent": {
-                    "name": "Strathfield",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101206"
-                  }
-                },
-                {
-                  "id": "200060",
-                  "isGlobalId": true,
-                  "name": "Central Station",
-                  "type": "stop",
-                  "arrivalTimePlanned": "2026-12-06T19:17:00Z",
                   "parent": {
                     "name": "Sydney",
                     "type": "locality"
@@ -2218,159 +2005,6 @@
     "url": "https://transportnsw.info/alerts/details#/acfd37d675e7778abc8bf16821c0e9c55e5de10b",
     "content": "due to vandalism of equipment at St Marys. Allow extra travel time.",
     "subtitle": "Running late"
-  },
-  {
-    "type": "lineInfo",
-    "id": "ems-83012",
-    "version": 10516,
-    "priority": "normal",
-    "timestamps": {
-      "creation": "2026-12-06T13:51:00Z",
-      "lastModification": "2026-12-06T16:46:00Z",
-      "availability": {
-        "from": "2026-12-06T14:00:00Z",
-        "to": "2026-12-07T09:00:00Z"
-      },
-      "validity": [
-        {
-          "from": "2026-12-06T18:00:00Z",
-          "to": "2026-12-07T09:00:00Z"
-        }
-      ],
-      "expiration": "2026-12-07T09:00:59Z"
-    },
-    "infoLinks": [
-      {
-        "urlText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
-        "url": "https://transportnsw.info/alerts/details#/ems-83012",
-        "content": "<div>Due to operational requirements, this service will be a road coach between Brisbane and Grafton.</div>",
-        "subtitle": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
-        "smsText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
-        "speechText": "Due to operational requirements, this service will be a road coach between Brisbane and Grafton."
-      }
-    ],
-    "properties": {
-      "announcementType": "serviceChange",
-      "publishToAreas": "1",
-      "producerRef": "MENTZ-EMS",
-      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
-      "messageRef": "a2fa53d1-2ae7-566f-85b8-e60282418641",
-      "AlertCause": "unknown",
-      "publisher": "ems.comm.addinfo",
-      "providerCode": "TfNSW",
-      "smsText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
-      "speechText": "Due to operational requirements, this service will be a road coach between Brisbane and Grafton."
-    },
-    "affected": {
-      "lines": [
-        {
-          "id": "nsw:76032: :R:",
-          "destination": {
-            "name": "Central Station, Sydney",
-            "type": "stop"
-          },
-          "name": "Regional Trains and Coaches Network 32",
-          "number": "32",
-          "description": "Brisbane (Roma Street) to Central",
-          "product": {
-            "id": 3,
-            "class": 1,
-            "iconId": 1
-          },
-          "operator": {
-            "id": "NSWTTLT",
-            "name": "NSW TrainLink"
-          },
-          "iconId": 3
-        }
-      ]
-    },
-    "urlText": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026",
-    "url": "https://transportnsw.info/alerts/details#/ems-83012",
-    "content": "<div>Due to operational requirements, this service will be a road coach between Brisbane and Grafton.</div>",
-    "subtitle": "32 XPT from Brisbane to Sydney service alteration for Monday 7th December 2026"
-  },
-  {
-    "type": "infrastructure",
-    "id": "ems-82965",
-    "version": 2,
-    "priority": "low",
-    "timestamps": {
-      "creation": "2026-12-05T11:03:00Z",
-      "lastModification": "2026-12-05T11:03:00Z",
-      "availability": {
-        "from": "2026-11-28T13:53:00Z",
-        "isOpenEnd": true,
-        "to": "2500-12-31T00:00:00Z"
-      },
-      "validity": [
-        {
-          "from": "2026-12-05T11:03:00Z",
-          "isOpenEnd": true,
-          "to": "2500-12-31T00:00:00Z"
-        }
-      ],
-      "expiration": "2506-01-13T01:54:59Z"
-    },
-    "infoLinks": [
-      {
-        "urlText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
-        "url": "https://transportnsw.info/alerts/details#/ems-82965",
-        "content": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212.",
-        "subtitle": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
-        "smsText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
-        "speechText": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212."
-      }
-    ],
-    "properties": {
-      "announcementType": "liftsEscalators",
-      "publishToAreas": "1",
-      "appliesTo": "departingArriving",
-      "producerRef": "MENTZ-EMS",
-      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
-      "messageRef": "58a0b02c-6a09-5e41-851c-4ea0679640ff",
-      "EquipmentReason": "liftFailure",
-      "publisher": "ems.comm.addinfo",
-      "stopIDglobalID": "214810",
-      "providerCode": "TfNSW",
-      "smsText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
-      "speechText": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212."
-    },
-    "affected": {
-      "stops": [
-        {
-          "id": "214810",
-          "isGlobalId": true,
-          "name": "Blacktown Station",
-          "type": "stop",
-          "parent": {
-            "id": "placeID:95308005:1",
-            "name": "Blacktown",
-            "type": "locality"
-          },
-          "properties": {
-            "stopId": "10101235"
-          }
-        }
-      ],
-      "Infrastructures": [
-        {
-          "name": "214810:L194",
-          "status": "INACTIVE",
-          "type": "ELEVATOR",
-          "infrastructureIds": [
-            {
-              "provider": "osm",
-              "id": "9252101712"
-            }
-          ]
-        }
-      ]
-    },
-    "urlText": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available",
-    "url": "https://transportnsw.info/alerts/details#/ems-82965",
-    "content": "At Blacktown Station Lift 1 between the concourse and Boys Ave is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9851 7212.",
-    "subtitle": "Blacktown Station Lift 1 between the concourse and Boys Ave is not available"
   },
   {
     "type": "lineInfo",
@@ -17599,19 +17233,19 @@
   {
     "type": "tripMessage",
     "id": "8680a774ed061a07ca1eaa4864d8acced661f0f1",
-    "version": 3960,
+    "version": 4512,
     "priority": "normal",
     "timestamps": {
       "creation": "2026-12-06T18:17:00Z",
-      "lastModification": "2026-12-06T19:23:00Z",
+      "lastModification": "2026-12-06T19:32:00Z",
       "availability": {
-        "from": "2026-12-06T19:23:00Z",
+        "from": "2026-12-06T19:32:00Z",
         "isOpenEnd": true,
         "to": "2500-12-31T00:00:00Z"
       },
       "validity": [
         {
-          "from": "2026-12-06T19:23:00Z",
+          "from": "2026-12-06T19:32:00Z",
           "isOpenEnd": true,
           "to": "2500-12-31T00:00:00Z"
         }
@@ -17643,244 +17277,6 @@
     "affected": {
       "lines": [
         {
-          "id": "nsw:020T1:W:R:",
-          "destination": {
-            "name": "Olympic Park Station, Sydney Olympic Park",
-            "type": "stop"
-          },
-          "name": "Sydney Trains Network T1 North Shore & Western Line",
-          "number": "T1 North Shore & Western Line",
-          "description": "Emu Plains or Richmond to City",
-          "product": {
-            "id": 1,
-            "class": 1,
-            "iconId": 1
-          },
-          "operator": {
-            "id": "x0001",
-            "name": "Sydney Trains"
-          },
-          "trips": [
-            {
-              "tripCode": 42,
-              "realtimeTripId": "107B.959.152.12.T.8.92906467",
-              "trainNumber": "42",
-              "departureTimePlannedJourneyOrigin": "2026-12-06T18:34:00Z",
-              "stops": [
-                {
-                  "id": "276220",
-                  "isGlobalId": true,
-                  "name": "Schofields Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:34:00Z",
-                  "parent": {
-                    "name": "Schofields",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101238"
-                  }
-                },
-                {
-                  "id": "276310",
-                  "isGlobalId": true,
-                  "name": "Quakers Hill Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:37:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:36:00Z",
-                  "parent": {
-                    "name": "Quakers Hill",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101237"
-                  }
-                },
-                {
-                  "id": "214820",
-                  "isGlobalId": true,
-                  "name": "Marayong Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:40:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:40:00Z",
-                  "parent": {
-                    "name": "Marayong",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101236"
-                  }
-                },
-                {
-                  "id": "214810",
-                  "isGlobalId": true,
-                  "name": "Blacktown Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:44:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:43:00Z",
-                  "parent": {
-                    "name": "Blacktown",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101235"
-                  }
-                },
-                {
-                  "id": "214710",
-                  "isGlobalId": true,
-                  "name": "Seven Hills Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:47:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:47:00Z",
-                  "parent": {
-                    "name": "Seven Hills",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101234"
-                  }
-                },
-                {
-                  "id": "214610",
-                  "isGlobalId": true,
-                  "name": "Toongabbie Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:50:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:49:00Z",
-                  "parent": {
-                    "name": "Toongabbie",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101233"
-                  }
-                },
-                {
-                  "id": "214530",
-                  "isGlobalId": true,
-                  "name": "Pendle Hill Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:52:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:52:00Z",
-                  "parent": {
-                    "name": "Pendle Hill",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101232"
-                  }
-                },
-                {
-                  "id": "214520",
-                  "isGlobalId": true,
-                  "name": "Wentworthville Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:55:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:54:00Z",
-                  "parent": {
-                    "name": "Wentworthville",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101231"
-                  }
-                },
-                {
-                  "id": "214510",
-                  "isGlobalId": true,
-                  "name": "Westmead Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:57:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:57:00Z",
-                  "parent": {
-                    "name": "Westmead",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101230"
-                  }
-                },
-                {
-                  "id": "215020",
-                  "isGlobalId": true,
-                  "name": "Parramatta Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:01:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:00:00Z",
-                  "parent": {
-                    "name": "Parramatta",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101229"
-                  }
-                },
-                {
-                  "id": "214110",
-                  "isGlobalId": true,
-                  "name": "Lidcombe Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:07:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:07:00Z",
-                  "parent": {
-                    "name": "Lidcombe",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101218"
-                  }
-                },
-                {
-                  "id": "213510",
-                  "isGlobalId": true,
-                  "name": "Strathfield Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:14:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:13:00Z",
-                  "parent": {
-                    "name": "Strathfield",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101206"
-                  }
-                },
-                {
-                  "id": "201510",
-                  "isGlobalId": true,
-                  "name": "Redfern Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:25:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:24:00Z",
-                  "parent": {
-                    "name": "Eveleigh",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101421"
-                  }
-                },
-                {
-                  "id": "200060",
-                  "isGlobalId": true,
-                  "name": "Central Station",
-                  "type": "stop",
-                  "arrivalTimePlanned": "2026-12-06T19:27:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101100"
-                  }
-                }
-              ]
-            }
-          ],
-          "iconId": 1
-        },
-        {
           "id": "nsw:020T1:N:H:",
           "destination": {
             "name": "Berowra Station, Berowra",
@@ -17899,87 +17295,6 @@
             "name": "Sydney Trains"
           },
           "trips": [
-            {
-              "tripCode": 439,
-              "realtimeTripId": "172D.959.152.4.A.8.92901973",
-              "trainNumber": "439",
-              "departureTimePlannedJourneyOrigin": "2026-12-06T19:13:00Z",
-              "stops": [
-                {
-                  "id": "200060",
-                  "isGlobalId": true,
-                  "name": "Central Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:13:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101100"
-                  }
-                },
-                {
-                  "id": "200070",
-                  "isGlobalId": true,
-                  "name": "Town Hall Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:16:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:15:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101101"
-                  }
-                },
-                {
-                  "id": "200080",
-                  "isGlobalId": true,
-                  "name": "Wynyard Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:19:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:18:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101102"
-                  }
-                },
-                {
-                  "id": "206110",
-                  "isGlobalId": true,
-                  "name": "Milsons Point Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:23:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:22:00Z",
-                  "parent": {
-                    "name": "Milsons Point",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101111"
-                  }
-                },
-                {
-                  "id": "206010",
-                  "isGlobalId": true,
-                  "name": "North Sydney Station",
-                  "type": "stop",
-                  "arrivalTimePlanned": "2026-12-06T19:25:00Z",
-                  "parent": {
-                    "name": "North Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101112"
-                  }
-                }
-              ]
-            },
             {
               "tripCode": 923,
               "realtimeTripId": "107C.959.152.12.T.8.92906466",
@@ -85295,19 +84610,19 @@
   {
     "type": "tripMessage",
     "id": "380db2e90a7ef1dad7b7ad8bdf23c2c7c3394ebb",
-    "version": 821,
+    "version": 1270,
     "priority": "normal",
     "timestamps": {
       "creation": "2026-12-06T19:13:00Z",
-      "lastModification": "2026-12-06T19:27:00Z",
+      "lastModification": "2026-12-06T19:34:00Z",
       "availability": {
-        "from": "2026-12-06T19:27:00Z",
+        "from": "2026-12-06T19:34:00Z",
         "isOpenEnd": true,
         "to": "2500-12-31T00:00:00Z"
       },
       "validity": [
         {
-          "from": "2026-12-06T19:27:00Z",
+          "from": "2026-12-06T19:34:00Z",
           "isOpenEnd": true,
           "to": "2500-12-31T00:00:00Z"
         }
@@ -89312,6 +88627,312 @@
                   }
                 }
               ]
+            },
+            {
+              "tripCode": 886,
+              "realtimeTripId": "197D.959.152.4.B.8.92904011",
+              "trainNumber": "886",
+              "departureTimePlannedJourneyOrigin": "2026-12-06T21:15:00Z",
+              "stops": [
+                {
+                  "id": "200060",
+                  "isGlobalId": true,
+                  "name": "Central Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:15:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101100"
+                  }
+                },
+                {
+                  "id": "200070",
+                  "isGlobalId": true,
+                  "name": "Town Hall Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:18:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:17:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101101"
+                  }
+                },
+                {
+                  "id": "200080",
+                  "isGlobalId": true,
+                  "name": "Wynyard Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:21:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:20:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101102"
+                  }
+                },
+                {
+                  "id": "206110",
+                  "isGlobalId": true,
+                  "name": "Milsons Point Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:25:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:24:00Z",
+                  "parent": {
+                    "name": "Milsons Point",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101111"
+                  }
+                },
+                {
+                  "id": "206010",
+                  "isGlobalId": true,
+                  "name": "North Sydney Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:27:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:26:00Z",
+                  "parent": {
+                    "name": "North Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101112"
+                  }
+                },
+                {
+                  "id": "206020",
+                  "isGlobalId": true,
+                  "name": "Waverton Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:29:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:29:00Z",
+                  "parent": {
+                    "name": "Waverton",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101113"
+                  }
+                },
+                {
+                  "id": "206510",
+                  "isGlobalId": true,
+                  "name": "Wollstonecraft Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:31:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:31:00Z",
+                  "parent": {
+                    "name": "Wollstonecraft",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101114"
+                  }
+                },
+                {
+                  "id": "206520",
+                  "isGlobalId": true,
+                  "name": "St Leonards Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:34:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:33:00Z",
+                  "parent": {
+                    "name": "St Leonards",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101115"
+                  }
+                },
+                {
+                  "id": "206410",
+                  "isGlobalId": true,
+                  "name": "Artarmon Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:36:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:36:00Z",
+                  "parent": {
+                    "name": "Artarmon",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101116"
+                  }
+                },
+                {
+                  "id": "206710",
+                  "isGlobalId": true,
+                  "name": "Chatswood Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:40:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:39:00Z",
+                  "parent": {
+                    "name": "Chatswood",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101117"
+                  }
+                },
+                {
+                  "id": "206910",
+                  "isGlobalId": true,
+                  "name": "Roseville Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:42:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:41:00Z",
+                  "parent": {
+                    "name": "Roseville",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101118"
+                  }
+                },
+                {
+                  "id": "207010",
+                  "isGlobalId": true,
+                  "name": "Lindfield Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:45:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:44:00Z",
+                  "parent": {
+                    "name": "Lindfield",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101119"
+                  }
+                },
+                {
+                  "id": "207110",
+                  "isGlobalId": true,
+                  "name": "Killara Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:47:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:46:00Z",
+                  "parent": {
+                    "name": "Killara",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101120"
+                  }
+                },
+                {
+                  "id": "207210",
+                  "isGlobalId": true,
+                  "name": "Gordon Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:50:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:49:00Z",
+                  "parent": {
+                    "name": "Gordon",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101121"
+                  }
+                },
+                {
+                  "id": "207310",
+                  "isGlobalId": true,
+                  "name": "Pymble Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:52:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:52:00Z",
+                  "parent": {
+                    "name": "Pymble",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101122"
+                  }
+                },
+                {
+                  "id": "207410",
+                  "isGlobalId": true,
+                  "name": "Turramurra Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:55:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:54:00Z",
+                  "parent": {
+                    "name": "Turramurra",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101123"
+                  }
+                },
+                {
+                  "id": "207420",
+                  "isGlobalId": true,
+                  "name": "Warrawee Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:57:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:56:00Z",
+                  "parent": {
+                    "name": "Warrawee",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101124"
+                  }
+                },
+                {
+                  "id": "207610",
+                  "isGlobalId": true,
+                  "name": "Wahroonga Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:59:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:58:00Z",
+                  "parent": {
+                    "name": "Wahroonga",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101125"
+                  }
+                },
+                {
+                  "id": "207710",
+                  "isGlobalId": true,
+                  "name": "Waitara Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T22:01:00Z",
+                  "arrivalTimePlanned": "2026-12-06T22:01:00Z",
+                  "parent": {
+                    "name": "Waitara",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101126"
+                  }
+                },
+                {
+                  "id": "207720",
+                  "isGlobalId": true,
+                  "name": "Hornsby Station",
+                  "type": "stop",
+                  "arrivalTimePlanned": "2026-12-06T22:04:00Z",
+                  "parent": {
+                    "name": "Hornsby",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101127"
+                  }
+                }
+              ]
             }
           ],
           "iconId": 1
@@ -91723,6 +91344,207 @@
                   "name": "Central Station",
                   "type": "stop",
                   "arrivalTimePlanned": "2026-12-06T21:59:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101100"
+                  }
+                }
+              ]
+            },
+            {
+              "tripCode": 142,
+              "realtimeTripId": "197C.959.152.4.B.8.92904009",
+              "trainNumber": "142",
+              "departureTimePlannedJourneyOrigin": "2026-12-06T20:14:00Z",
+              "stops": [
+                {
+                  "id": "275010",
+                  "isGlobalId": true,
+                  "name": "Penrith Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:14:00Z",
+                  "parent": {
+                    "name": "Penrith",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101252"
+                  }
+                },
+                {
+                  "id": "274720",
+                  "isGlobalId": true,
+                  "name": "Kingswood Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:17:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:17:00Z",
+                  "parent": {
+                    "name": "Kingswood (2747)",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101251"
+                  }
+                },
+                {
+                  "id": "274710",
+                  "isGlobalId": true,
+                  "name": "Werrington Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:21:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:20:00Z",
+                  "parent": {
+                    "name": "Werrington",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101250"
+                  }
+                },
+                {
+                  "id": "276010",
+                  "isGlobalId": true,
+                  "name": "St Marys Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:23:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:23:00Z",
+                  "parent": {
+                    "name": "North St Marys",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101249"
+                  }
+                },
+                {
+                  "id": "277010",
+                  "isGlobalId": true,
+                  "name": "Mount Druitt Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:27:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:27:00Z",
+                  "parent": {
+                    "name": "Mount Druitt",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101248"
+                  }
+                },
+                {
+                  "id": "276610",
+                  "isGlobalId": true,
+                  "name": "Rooty Hill Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:30:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:30:00Z",
+                  "parent": {
+                    "name": "Rooty Hill",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101247"
+                  }
+                },
+                {
+                  "id": "276710",
+                  "isGlobalId": true,
+                  "name": "Doonside Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:33:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:33:00Z",
+                  "parent": {
+                    "name": "Doonside",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101246"
+                  }
+                },
+                {
+                  "id": "214810",
+                  "isGlobalId": true,
+                  "name": "Blacktown Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:38:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:37:00Z",
+                  "parent": {
+                    "name": "Blacktown",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101235"
+                  }
+                },
+                {
+                  "id": "214710",
+                  "isGlobalId": true,
+                  "name": "Seven Hills Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:41:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:40:00Z",
+                  "parent": {
+                    "name": "Seven Hills",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101234"
+                  }
+                },
+                {
+                  "id": "215020",
+                  "isGlobalId": true,
+                  "name": "Parramatta Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:49:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:48:00Z",
+                  "parent": {
+                    "name": "Parramatta",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101229"
+                  }
+                },
+                {
+                  "id": "213510",
+                  "isGlobalId": true,
+                  "name": "Strathfield Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:01:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:00:00Z",
+                  "parent": {
+                    "name": "Strathfield",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101206"
+                  }
+                },
+                {
+                  "id": "201510",
+                  "isGlobalId": true,
+                  "name": "Redfern Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T21:12:00Z",
+                  "arrivalTimePlanned": "2026-12-06T21:11:00Z",
+                  "parent": {
+                    "name": "Eveleigh",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101421"
+                  }
+                },
+                {
+                  "id": "200060",
+                  "isGlobalId": true,
+                  "name": "Central Station",
+                  "type": "stop",
+                  "arrivalTimePlanned": "2026-12-06T21:14:00Z",
                   "parent": {
                     "name": "Sydney",
                     "type": "locality"
@@ -96816,19 +96638,19 @@
   {
     "type": "tripMessage",
     "id": "f6fda0e803daa28d7d37f710a54dc25aa523ca78",
-    "version": 2113,
+    "version": 2412,
     "priority": "normal",
     "timestamps": {
       "creation": "2026-12-06T18:49:00Z",
-      "lastModification": "2026-12-06T19:24:00Z",
+      "lastModification": "2026-12-06T19:29:00Z",
       "availability": {
-        "from": "2026-12-06T19:24:00Z",
+        "from": "2026-12-06T19:29:00Z",
         "isOpenEnd": true,
         "to": "2500-12-31T00:00:00Z"
       },
       "validity": [
         {
-          "from": "2026-12-06T19:24:00Z",
+          "from": "2026-12-06T19:29:00Z",
           "isOpenEnd": true,
           "to": "2500-12-31T00:00:00Z"
         }
@@ -96878,222 +96700,6 @@
             "name": "NSW Trains"
           },
           "trips": [
-            {
-              "tripCode": 163,
-              "realtimeTripId": "N466.959.152.4.D.10.92902383",
-              "trainNumber": "163",
-              "departureTimePlannedJourneyOrigin": "2026-12-06T18:21:00Z",
-              "stops": [
-                {
-                  "id": "229310",
-                  "isGlobalId": true,
-                  "name": "Newcastle Interchange",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:21:00Z",
-                  "parent": {
-                    "name": "Wickham",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101165"
-                  }
-                },
-                {
-                  "id": "230310",
-                  "isGlobalId": true,
-                  "name": "Hamilton Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:24:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:23:00Z",
-                  "parent": {
-                    "name": "Hamilton",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101161"
-                  }
-                },
-                {
-                  "id": "229210",
-                  "isGlobalId": true,
-                  "name": "Broadmeadow Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:27:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:26:00Z",
-                  "parent": {
-                    "name": "Broadmeadow",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101160"
-                  }
-                },
-                {
-                  "id": "228520",
-                  "isGlobalId": true,
-                  "name": "Cardiff Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:34:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:33:00Z",
-                  "parent": {
-                    "name": "Cardiff",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101157"
-                  }
-                },
-                {
-                  "id": "228330",
-                  "isGlobalId": true,
-                  "name": "Fassifern Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:45:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:44:00Z",
-                  "parent": {
-                    "name": "Fassifern",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101151"
-                  }
-                },
-                {
-                  "id": "226410",
-                  "isGlobalId": true,
-                  "name": "Morisset Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:01:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:00:00Z",
-                  "parent": {
-                    "name": "Morisset",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101148"
-                  }
-                },
-                {
-                  "id": "225920",
-                  "isGlobalId": true,
-                  "name": "Wyong Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:16:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:16:00Z",
-                  "parent": {
-                    "name": "Wyong",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101145"
-                  }
-                },
-                {
-                  "id": "225910",
-                  "isGlobalId": true,
-                  "name": "Tuggerah Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:19:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:19:00Z",
-                  "parent": {
-                    "name": "Tuggerah",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101144"
-                  }
-                },
-                {
-                  "id": "225040",
-                  "isGlobalId": true,
-                  "name": "Gosford Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:34:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:33:00Z",
-                  "parent": {
-                    "name": "Gosford",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101139"
-                  }
-                },
-                {
-                  "id": "225610",
-                  "isGlobalId": true,
-                  "name": "Woy Woy Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:42:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:41:00Z",
-                  "parent": {
-                    "name": "Woy Woy",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101135"
-                  }
-                },
-                {
-                  "id": "207720",
-                  "isGlobalId": true,
-                  "name": "Hornsby Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T20:18:00Z",
-                  "arrivalTimePlanned": "2026-12-06T20:17:00Z",
-                  "parent": {
-                    "name": "Hornsby",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101127"
-                  }
-                },
-                {
-                  "id": "212110",
-                  "isGlobalId": true,
-                  "name": "Epping Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T20:29:00Z",
-                  "arrivalTimePlanned": "2026-12-06T20:28:00Z",
-                  "parent": {
-                    "name": "Epping",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101429"
-                  }
-                },
-                {
-                  "id": "213510",
-                  "isGlobalId": true,
-                  "name": "Strathfield Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T20:42:00Z",
-                  "arrivalTimePlanned": "2026-12-06T20:41:00Z",
-                  "parent": {
-                    "name": "Strathfield",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101206"
-                  }
-                },
-                {
-                  "id": "200060",
-                  "isGlobalId": true,
-                  "name": "Central Station",
-                  "type": "stop",
-                  "arrivalTimePlanned": "2026-12-06T20:56:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101100"
-                  }
-                }
-              ]
-            },
             {
               "tripCode": 86,
               "realtimeTripId": "N412.959.152.4.D.10.92908980",
@@ -98815,6 +98421,318 @@
                   "name": "Central Station",
                   "type": "stop",
                   "arrivalTimePlanned": "2026-12-06T21:42:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101100"
+                  }
+                }
+              ]
+            },
+            {
+              "tripCode": 32,
+              "realtimeTripId": "N462.959.152.4.D.10.92909365",
+              "trainNumber": "32",
+              "departureTimePlannedJourneyOrigin": "2026-12-06T19:19:00Z",
+              "stops": [
+                {
+                  "id": "225040",
+                  "isGlobalId": true,
+                  "name": "Gosford Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:19:00Z",
+                  "parent": {
+                    "name": "Gosford",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101139"
+                  }
+                },
+                {
+                  "id": "225610",
+                  "isGlobalId": true,
+                  "name": "Woy Woy Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:27:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:26:00Z",
+                  "parent": {
+                    "name": "Woy Woy",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101135"
+                  }
+                },
+                {
+                  "id": "207720",
+                  "isGlobalId": true,
+                  "name": "Hornsby Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:03:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:02:00Z",
+                  "parent": {
+                    "name": "Hornsby",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101127"
+                  }
+                },
+                {
+                  "id": "212110",
+                  "isGlobalId": true,
+                  "name": "Epping Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:14:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:13:00Z",
+                  "parent": {
+                    "name": "Epping",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101429"
+                  }
+                },
+                {
+                  "id": "213510",
+                  "isGlobalId": true,
+                  "name": "Strathfield Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:27:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:26:00Z",
+                  "parent": {
+                    "name": "Strathfield",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101206"
+                  }
+                },
+                {
+                  "id": "200060",
+                  "isGlobalId": true,
+                  "name": "Central Station",
+                  "type": "stop",
+                  "arrivalTimePlanned": "2026-12-06T20:41:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101100"
+                  }
+                }
+              ]
+            },
+            {
+              "tripCode": 163,
+              "realtimeTripId": "N466.959.152.4.D.10.92902383",
+              "trainNumber": "163",
+              "departureTimePlannedJourneyOrigin": "2026-12-06T18:21:00Z",
+              "stops": [
+                {
+                  "id": "229310",
+                  "isGlobalId": true,
+                  "name": "Newcastle Interchange",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:21:00Z",
+                  "parent": {
+                    "name": "Wickham",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101165"
+                  }
+                },
+                {
+                  "id": "230310",
+                  "isGlobalId": true,
+                  "name": "Hamilton Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:24:00Z",
+                  "arrivalTimePlanned": "2026-12-06T18:23:00Z",
+                  "parent": {
+                    "name": "Hamilton",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101161"
+                  }
+                },
+                {
+                  "id": "229210",
+                  "isGlobalId": true,
+                  "name": "Broadmeadow Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:27:00Z",
+                  "arrivalTimePlanned": "2026-12-06T18:26:00Z",
+                  "parent": {
+                    "name": "Broadmeadow",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101160"
+                  }
+                },
+                {
+                  "id": "228520",
+                  "isGlobalId": true,
+                  "name": "Cardiff Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:34:00Z",
+                  "arrivalTimePlanned": "2026-12-06T18:33:00Z",
+                  "parent": {
+                    "name": "Cardiff",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101157"
+                  }
+                },
+                {
+                  "id": "228330",
+                  "isGlobalId": true,
+                  "name": "Fassifern Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:45:00Z",
+                  "arrivalTimePlanned": "2026-12-06T18:44:00Z",
+                  "parent": {
+                    "name": "Fassifern",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101151"
+                  }
+                },
+                {
+                  "id": "226410",
+                  "isGlobalId": true,
+                  "name": "Morisset Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:01:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:00:00Z",
+                  "parent": {
+                    "name": "Morisset",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101148"
+                  }
+                },
+                {
+                  "id": "225920",
+                  "isGlobalId": true,
+                  "name": "Wyong Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:16:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:16:00Z",
+                  "parent": {
+                    "name": "Wyong",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101145"
+                  }
+                },
+                {
+                  "id": "225910",
+                  "isGlobalId": true,
+                  "name": "Tuggerah Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:19:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:19:00Z",
+                  "parent": {
+                    "name": "Tuggerah",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101144"
+                  }
+                },
+                {
+                  "id": "225040",
+                  "isGlobalId": true,
+                  "name": "Gosford Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:34:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:33:00Z",
+                  "parent": {
+                    "name": "Gosford",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101139"
+                  }
+                },
+                {
+                  "id": "225610",
+                  "isGlobalId": true,
+                  "name": "Woy Woy Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:42:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:41:00Z",
+                  "parent": {
+                    "name": "Woy Woy",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101135"
+                  }
+                },
+                {
+                  "id": "207720",
+                  "isGlobalId": true,
+                  "name": "Hornsby Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:18:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:17:00Z",
+                  "parent": {
+                    "name": "Hornsby",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101127"
+                  }
+                },
+                {
+                  "id": "212110",
+                  "isGlobalId": true,
+                  "name": "Epping Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:29:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:28:00Z",
+                  "parent": {
+                    "name": "Epping",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101429"
+                  }
+                },
+                {
+                  "id": "213510",
+                  "isGlobalId": true,
+                  "name": "Strathfield Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T20:42:00Z",
+                  "arrivalTimePlanned": "2026-12-06T20:41:00Z",
+                  "parent": {
+                    "name": "Strathfield",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101206"
+                  }
+                },
+                {
+                  "id": "200060",
+                  "isGlobalId": true,
+                  "name": "Central Station",
+                  "type": "stop",
+                  "arrivalTimePlanned": "2026-12-06T20:56:00Z",
                   "parent": {
                     "name": "Sydney",
                     "type": "locality"
@@ -103182,19 +103100,19 @@
   {
     "type": "tripMessage",
     "id": "4092743f217ea9047216f8a742f6bb54fb0ce4b7",
-    "version": 4753,
+    "version": 5052,
     "priority": "normal",
     "timestamps": {
       "creation": "2026-12-06T18:05:00Z",
-      "lastModification": "2026-12-06T19:24:00Z",
+      "lastModification": "2026-12-06T19:29:00Z",
       "availability": {
-        "from": "2026-12-06T19:24:00Z",
+        "from": "2026-12-06T19:29:00Z",
         "isOpenEnd": true,
         "to": "2500-12-31T00:00:00Z"
       },
       "validity": [
         {
-          "from": "2026-12-06T19:24:00Z",
+          "from": "2026-12-06T19:29:00Z",
           "isOpenEnd": true,
           "to": "2500-12-31T00:00:00Z"
         }
@@ -103225,6 +103143,304 @@
     },
     "affected": {
       "lines": [
+        {
+          "id": "nsw:020T4: :R:",
+          "destination": {
+            "name": "Bondi Junction Station, Bondi Junction",
+            "type": "stop"
+          },
+          "name": "Sydney Trains Network T4 Eastern Suburbs & Illawarra Line",
+          "number": "T4 Eastern Suburbs & Illawarra Line",
+          "description": "Waterfall or Cronulla to Bondi Junction",
+          "product": {
+            "id": 1,
+            "class": 1,
+            "iconId": 1
+          },
+          "operator": {
+            "id": "x0001",
+            "name": "Sydney Trains"
+          },
+          "trips": [
+            {
+              "tripCode": 699,
+              "realtimeTripId": "621B.959.152.4.T.8.92904866",
+              "trainNumber": "699",
+              "departureTimePlannedJourneyOrigin": "2026-12-06T18:53:00Z",
+              "stops": [
+                {
+                  "id": "223330",
+                  "isGlobalId": true,
+                  "name": "Waterfall Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:53:00Z",
+                  "parent": {
+                    "name": "Waterfall",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101355"
+                  }
+                },
+                {
+                  "id": "223320",
+                  "isGlobalId": true,
+                  "name": "Heathcote Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T18:58:00Z",
+                  "arrivalTimePlanned": "2026-12-06T18:57:00Z",
+                  "parent": {
+                    "name": "Heathcote",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101354"
+                  }
+                },
+                {
+                  "id": "223310",
+                  "isGlobalId": true,
+                  "name": "Engadine Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:01:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:00:00Z",
+                  "parent": {
+                    "name": "Engadine",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101353"
+                  }
+                },
+                {
+                  "id": "223220",
+                  "isGlobalId": true,
+                  "name": "Loftus Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:05:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:05:00Z",
+                  "parent": {
+                    "name": "Loftus",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101352"
+                  }
+                },
+                {
+                  "id": "223210",
+                  "isGlobalId": true,
+                  "name": "Sutherland Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:08:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:07:00Z",
+                  "parent": {
+                    "name": "Sutherland",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101345"
+                  }
+                },
+                {
+                  "id": "222620",
+                  "isGlobalId": true,
+                  "name": "Jannali Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:10:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:10:00Z",
+                  "parent": {
+                    "name": "Jannali",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101344"
+                  }
+                },
+                {
+                  "id": "222310",
+                  "isGlobalId": true,
+                  "name": "Mortdale Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:17:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:16:00Z",
+                  "parent": {
+                    "name": "Mortdale",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101341"
+                  }
+                },
+                {
+                  "id": "222210",
+                  "isGlobalId": true,
+                  "name": "Penshurst Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:19:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:18:00Z",
+                  "parent": {
+                    "name": "Penshurst",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101340"
+                  }
+                },
+                {
+                  "id": "222010",
+                  "isGlobalId": true,
+                  "name": "Hurstville Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:22:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:21:00Z",
+                  "parent": {
+                    "name": "Hurstville",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101339"
+                  }
+                },
+                {
+                  "id": "220510",
+                  "isGlobalId": true,
+                  "name": "Wolli Creek Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:29:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:29:00Z",
+                  "parent": {
+                    "name": "Wolli Creek",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101328"
+                  }
+                },
+                {
+                  "id": "204420",
+                  "isGlobalId": true,
+                  "name": "Sydenham Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:33:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:33:00Z",
+                  "parent": {
+                    "name": "Sydenham",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101326"
+                  }
+                },
+                {
+                  "id": "201510",
+                  "isGlobalId": true,
+                  "name": "Redfern Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:39:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:38:00Z",
+                  "parent": {
+                    "name": "Eveleigh",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101421"
+                  }
+                },
+                {
+                  "id": "200060",
+                  "isGlobalId": true,
+                  "name": "Central Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:42:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:41:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101100"
+                  }
+                },
+                {
+                  "id": "200070",
+                  "isGlobalId": true,
+                  "name": "Town Hall Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:45:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:44:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101101"
+                  }
+                },
+                {
+                  "id": "200030",
+                  "isGlobalId": true,
+                  "name": "Martin Place Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:47:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:46:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101106"
+                  }
+                },
+                {
+                  "id": "201110",
+                  "isGlobalId": true,
+                  "name": "Kings Cross Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:49:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:49:00Z",
+                  "parent": {
+                    "name": "Potts Point",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101107"
+                  }
+                },
+                {
+                  "id": "202710",
+                  "isGlobalId": true,
+                  "name": "Edgecliff Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:52:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:51:00Z",
+                  "parent": {
+                    "name": "Edgecliff",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101108"
+                  }
+                },
+                {
+                  "id": "202210",
+                  "isGlobalId": true,
+                  "name": "Bondi Junction Station",
+                  "type": "stop",
+                  "arrivalTimePlanned": "2026-12-06T19:55:00Z",
+                  "parent": {
+                    "name": "Bondi Junction",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101109"
+                  }
+                }
+              ]
+            }
+          ],
+          "iconId": 1
+        },
         {
           "id": "nsw:02SCO: :R:",
           "destination": {
@@ -103890,14 +104106,14 @@
           "iconId": 2
         },
         {
-          "id": "nsw:020T4: :R:",
+          "id": "nsw:020T4: :H:",
           "destination": {
-            "name": "Bondi Junction Station, Bondi Junction",
+            "name": "Waterfall Station, Waterfall",
             "type": "stop"
           },
           "name": "Sydney Trains Network T4 Eastern Suburbs & Illawarra Line",
           "number": "T4 Eastern Suburbs & Illawarra Line",
-          "description": "Waterfall or Cronulla to Bondi Junction",
+          "description": "Bondi Junction to Waterfall or Cronulla",
           "product": {
             "id": 1,
             "class": 1,
@@ -103909,248 +104125,23 @@
           },
           "trips": [
             {
-              "tripCode": 699,
-              "realtimeTripId": "621B.959.152.4.T.8.92904866",
-              "trainNumber": "699",
-              "departureTimePlannedJourneyOrigin": "2026-12-06T18:53:00Z",
+              "tripCode": 256,
+              "realtimeTripId": "618D.959.152.60.T.8.92904090",
+              "trainNumber": "256",
+              "departureTimePlannedJourneyOrigin": "2026-12-06T18:55:00Z",
               "stops": [
                 {
-                  "id": "223330",
+                  "id": "202210",
                   "isGlobalId": true,
-                  "name": "Waterfall Station",
+                  "name": "Bondi Junction Station",
                   "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:53:00Z",
+                  "departureTimePlanned": "2026-12-06T18:55:00Z",
                   "parent": {
-                    "name": "Waterfall",
+                    "name": "Bondi Junction",
                     "type": "locality"
                   },
                   "properties": {
-                    "stopId": "10101355"
-                  }
-                },
-                {
-                  "id": "223320",
-                  "isGlobalId": true,
-                  "name": "Heathcote Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T18:58:00Z",
-                  "arrivalTimePlanned": "2026-12-06T18:57:00Z",
-                  "parent": {
-                    "name": "Heathcote",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101354"
-                  }
-                },
-                {
-                  "id": "223310",
-                  "isGlobalId": true,
-                  "name": "Engadine Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:01:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:00:00Z",
-                  "parent": {
-                    "name": "Engadine",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101353"
-                  }
-                },
-                {
-                  "id": "223220",
-                  "isGlobalId": true,
-                  "name": "Loftus Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:05:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:05:00Z",
-                  "parent": {
-                    "name": "Loftus",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101352"
-                  }
-                },
-                {
-                  "id": "223210",
-                  "isGlobalId": true,
-                  "name": "Sutherland Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:08:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:07:00Z",
-                  "parent": {
-                    "name": "Sutherland",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101345"
-                  }
-                },
-                {
-                  "id": "222620",
-                  "isGlobalId": true,
-                  "name": "Jannali Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:10:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:10:00Z",
-                  "parent": {
-                    "name": "Jannali",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101344"
-                  }
-                },
-                {
-                  "id": "222310",
-                  "isGlobalId": true,
-                  "name": "Mortdale Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:17:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:16:00Z",
-                  "parent": {
-                    "name": "Mortdale",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101341"
-                  }
-                },
-                {
-                  "id": "222210",
-                  "isGlobalId": true,
-                  "name": "Penshurst Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:19:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:18:00Z",
-                  "parent": {
-                    "name": "Penshurst",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101340"
-                  }
-                },
-                {
-                  "id": "222010",
-                  "isGlobalId": true,
-                  "name": "Hurstville Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:22:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:21:00Z",
-                  "parent": {
-                    "name": "Hurstville",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101339"
-                  }
-                },
-                {
-                  "id": "220510",
-                  "isGlobalId": true,
-                  "name": "Wolli Creek Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:29:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:29:00Z",
-                  "parent": {
-                    "name": "Wolli Creek",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101328"
-                  }
-                },
-                {
-                  "id": "204420",
-                  "isGlobalId": true,
-                  "name": "Sydenham Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:33:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:33:00Z",
-                  "parent": {
-                    "name": "Sydenham",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101326"
-                  }
-                },
-                {
-                  "id": "201510",
-                  "isGlobalId": true,
-                  "name": "Redfern Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:39:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:38:00Z",
-                  "parent": {
-                    "name": "Eveleigh",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101421"
-                  }
-                },
-                {
-                  "id": "200060",
-                  "isGlobalId": true,
-                  "name": "Central Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:42:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:41:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101100"
-                  }
-                },
-                {
-                  "id": "200070",
-                  "isGlobalId": true,
-                  "name": "Town Hall Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:45:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:44:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101101"
-                  }
-                },
-                {
-                  "id": "200030",
-                  "isGlobalId": true,
-                  "name": "Martin Place Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:47:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:46:00Z",
-                  "parent": {
-                    "name": "Sydney",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101106"
-                  }
-                },
-                {
-                  "id": "201110",
-                  "isGlobalId": true,
-                  "name": "Kings Cross Station",
-                  "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:49:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:49:00Z",
-                  "parent": {
-                    "name": "Potts Point",
-                    "type": "locality"
-                  },
-                  "properties": {
-                    "stopId": "10101107"
+                    "stopId": "10101109"
                   }
                 },
                 {
@@ -104158,8 +104149,8 @@
                   "isGlobalId": true,
                   "name": "Edgecliff Station",
                   "type": "stop",
-                  "departureTimePlanned": "2026-12-06T19:52:00Z",
-                  "arrivalTimePlanned": "2026-12-06T19:51:00Z",
+                  "departureTimePlanned": "2026-12-06T18:58:00Z",
+                  "arrivalTimePlanned": "2026-12-06T18:58:00Z",
                   "parent": {
                     "name": "Edgecliff",
                     "type": "locality"
@@ -104169,17 +104160,332 @@
                   }
                 },
                 {
-                  "id": "202210",
+                  "id": "201110",
                   "isGlobalId": true,
-                  "name": "Bondi Junction Station",
+                  "name": "Kings Cross Station",
                   "type": "stop",
-                  "arrivalTimePlanned": "2026-12-06T19:55:00Z",
+                  "departureTimePlanned": "2026-12-06T19:01:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:00:00Z",
                   "parent": {
-                    "name": "Bondi Junction",
+                    "name": "Potts Point",
                     "type": "locality"
                   },
                   "properties": {
-                    "stopId": "10101109"
+                    "stopId": "10101107"
+                  }
+                },
+                {
+                  "id": "200030",
+                  "isGlobalId": true,
+                  "name": "Martin Place Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:03:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:03:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101106"
+                  }
+                },
+                {
+                  "id": "200070",
+                  "isGlobalId": true,
+                  "name": "Town Hall Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:06:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:05:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101101"
+                  }
+                },
+                {
+                  "id": "200060",
+                  "isGlobalId": true,
+                  "name": "Central Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:09:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:08:00Z",
+                  "parent": {
+                    "name": "Sydney",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101100"
+                  }
+                },
+                {
+                  "id": "201510",
+                  "isGlobalId": true,
+                  "name": "Redfern Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:11:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:10:00Z",
+                  "parent": {
+                    "name": "Eveleigh",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101421"
+                  }
+                },
+                {
+                  "id": "204420",
+                  "isGlobalId": true,
+                  "name": "Sydenham Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:16:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:16:00Z",
+                  "parent": {
+                    "name": "Sydenham",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101326"
+                  }
+                },
+                {
+                  "id": "204430",
+                  "isGlobalId": true,
+                  "name": "Tempe Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:19:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:18:00Z",
+                  "parent": {
+                    "name": "Tempe",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101327"
+                  }
+                },
+                {
+                  "id": "220510",
+                  "isGlobalId": true,
+                  "name": "Wolli Creek Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:20:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:20:00Z",
+                  "parent": {
+                    "name": "Wolli Creek",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101328"
+                  }
+                },
+                {
+                  "id": "220520",
+                  "isGlobalId": true,
+                  "name": "Arncliffe Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:22:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:22:00Z",
+                  "parent": {
+                    "name": "Arncliffe",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101333"
+                  }
+                },
+                {
+                  "id": "221610",
+                  "isGlobalId": true,
+                  "name": "Banksia Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:24:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:24:00Z",
+                  "parent": {
+                    "name": "Banksia",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101334"
+                  }
+                },
+                {
+                  "id": "221620",
+                  "isGlobalId": true,
+                  "name": "Rockdale Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:26:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:25:00Z",
+                  "parent": {
+                    "name": "Rockdale",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101335"
+                  }
+                },
+                {
+                  "id": "221710",
+                  "isGlobalId": true,
+                  "name": "Kogarah Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:28:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:27:00Z",
+                  "parent": {
+                    "name": "Kogarah",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101336"
+                  }
+                },
+                {
+                  "id": "221810",
+                  "isGlobalId": true,
+                  "name": "Carlton Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:30:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:29:00Z",
+                  "parent": {
+                    "name": "Carlton",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101337"
+                  }
+                },
+                {
+                  "id": "222020",
+                  "isGlobalId": true,
+                  "name": "Allawah Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:32:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:31:00Z",
+                  "parent": {
+                    "name": "Hurstville",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101338"
+                  }
+                },
+                {
+                  "id": "222010",
+                  "isGlobalId": true,
+                  "name": "Hurstville Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:35:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:34:00Z",
+                  "parent": {
+                    "name": "Hurstville",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101339"
+                  }
+                },
+                {
+                  "id": "222210",
+                  "isGlobalId": true,
+                  "name": "Penshurst Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:37:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:36:00Z",
+                  "parent": {
+                    "name": "Penshurst",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101340"
+                  }
+                },
+                {
+                  "id": "222310",
+                  "isGlobalId": true,
+                  "name": "Mortdale Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:39:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:38:00Z",
+                  "parent": {
+                    "name": "Mortdale",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101341"
+                  }
+                },
+                {
+                  "id": "223210",
+                  "isGlobalId": true,
+                  "name": "Sutherland Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:48:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:47:00Z",
+                  "parent": {
+                    "name": "Sutherland",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101345"
+                  }
+                },
+                {
+                  "id": "223220",
+                  "isGlobalId": true,
+                  "name": "Loftus Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:50:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:50:00Z",
+                  "parent": {
+                    "name": "Loftus",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101352"
+                  }
+                },
+                {
+                  "id": "223310",
+                  "isGlobalId": true,
+                  "name": "Engadine Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:55:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:54:00Z",
+                  "parent": {
+                    "name": "Engadine",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101353"
+                  }
+                },
+                {
+                  "id": "223320",
+                  "isGlobalId": true,
+                  "name": "Heathcote Station",
+                  "type": "stop",
+                  "departureTimePlanned": "2026-12-06T19:58:00Z",
+                  "arrivalTimePlanned": "2026-12-06T19:57:00Z",
+                  "parent": {
+                    "name": "Heathcote",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101354"
+                  }
+                },
+                {
+                  "id": "223330",
+                  "isGlobalId": true,
+                  "name": "Waterfall Station",
+                  "type": "stop",
+                  "arrivalTimePlanned": "2026-12-06T20:03:00Z",
+                  "parent": {
+                    "name": "Waterfall",
+                    "type": "locality"
+                  },
+                  "properties": {
+                    "stopId": "10101355"
                   }
                 }
               ]
