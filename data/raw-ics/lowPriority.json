@@ -82,6 +82,77 @@
     "subtitle": "Woy Woy Station Lift 4 between the car park and George St is not available"
   },
   {
+    "type": "lineInfo",
+    "id": "ems-83971",
+    "version": 1,
+    "priority": "low",
+    "timestamps": {
+      "creation": "2026-12-18T23:46:00Z",
+      "lastModification": "2026-12-18T23:46:00Z",
+      "availability": {
+        "from": "2026-12-18T23:35:00Z",
+        "to": "2026-12-19T09:35:00Z"
+      },
+      "validity": [
+        {
+          "from": "2026-12-18T23:35:00Z",
+          "to": "2026-12-19T09:35:00Z"
+        }
+      ],
+      "expiration": "2026-12-19T09:35:59Z"
+    },
+    "infoLinks": [
+      {
+        "urlText": "Train service delays between Melbourne (Southern Cross) Station and Central Station",
+        "url": "https://transportnsw.info/alerts/details#/ems-83971",
+        "content": "There are delays on route 624 train services due to temporary speed restrictions. \n Plan ahead and allow extra travel time.",
+        "subtitle": "Train service delays between Melbourne (Southern Cross) Station and Central Station",
+        "smsText": "Train service delays between Melbourne (Southern Cross) Station and Central Station",
+        "speechText": "There are delays on route 624 train services due to temporary speed restrictions. \n Plan ahead and allow extra travel time."
+      }
+    ],
+    "properties": {
+      "announcementType": "serviceChange",
+      "publishToAreas": "1",
+      "producerRef": "MENTZ-EMS",
+      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
+      "messageRef": "bb07a699-76d1-5bb1-a460-7bae19ed6d89",
+      "Others": "speedRestrictions",
+      "publisher": "ems.comm.addinfo",
+      "providerCode": "TfNSW",
+      "smsText": "Train service delays between Melbourne (Southern Cross) Station and Central Station",
+      "speechText": "There are delays on route 624 train services due to temporary speed restrictions. \n Plan ahead and allow extra travel time."
+    },
+    "affected": {
+      "lines": [
+        {
+          "id": "nsw:76624: :R:",
+          "destination": {
+            "name": "Central Station, Sydney",
+            "type": "stop"
+          },
+          "name": "Regional Trains and Coaches Network 624",
+          "number": "624",
+          "description": "Melbourne (Southern Cross) to Central",
+          "product": {
+            "id": 3,
+            "class": 1,
+            "iconId": 1
+          },
+          "operator": {
+            "id": "NSWTTLT",
+            "name": "NSW TrainLink"
+          },
+          "iconId": 3
+        }
+      ]
+    },
+    "urlText": "Train service delays between Melbourne (Southern Cross) Station and Central Station",
+    "url": "https://transportnsw.info/alerts/details#/ems-83971",
+    "content": "There are delays on route 624 train services due to temporary speed restrictions. \n Plan ahead and allow extra travel time.",
+    "subtitle": "Train service delays between Melbourne (Southern Cross) Station and Central Station"
+  },
+  {
     "type": "infrastructure",
     "id": "ems-83488",
     "version": 1,
@@ -162,182 +233,6 @@
     "url": "https://transportnsw.info/alerts/details#/ems-83488",
     "content": "At Epping Station Lift 4 between the footbridge and Beecroft Rd (westside) is temporarily out of service.",
     "subtitle": "Epping Station Lift 4 between the footbridge and Beecroft Rd (westside) is not available"
-  },
-  {
-    "type": "infrastructure",
-    "id": "ems-83491",
-    "version": 1,
-    "priority": "low",
-    "timestamps": {
-      "creation": "2026-12-13T10:39:00Z",
-      "lastModification": "2026-12-13T10:39:00Z",
-      "availability": {
-        "from": "2022-07-01T16:15:00Z",
-        "isOpenEnd": true,
-        "to": "2500-12-31T00:00:00Z"
-      },
-      "validity": [
-        {
-          "from": "2026-12-13T10:39:00Z",
-          "isOpenEnd": true,
-          "to": "2500-12-31T00:00:00Z"
-        }
-      ],
-      "expiration": "2506-01-21T01:30:59Z"
-    },
-    "infoLinks": [
-      {
-        "urlText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
-        "url": "https://transportnsw.info/alerts/details#/ems-83491",
-        "content": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777.",
-        "subtitle": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
-        "smsText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
-        "speechText": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777."
-      }
-    ],
-    "properties": {
-      "announcementType": "liftsEscalators",
-      "publishToAreas": "1",
-      "appliesTo": "departingArriving",
-      "producerRef": "MENTZ-EMS",
-      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
-      "messageRef": "5c38f1ae-d1f8-5b59-b443-b35d2f845ae8",
-      "EquipmentReason": "escalatorFailure",
-      "publisher": "ems.comm.addinfo",
-      "stopIDglobalID": "200060",
-      "providerCode": "TfNSW",
-      "smsText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
-      "speechText": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777."
-    },
-    "affected": {
-      "stops": [
-        {
-          "id": "200060",
-          "isGlobalId": true,
-          "name": "Central Station",
-          "type": "stop",
-          "parent": {
-            "id": "placeID:95301001:1",
-            "name": "Sydney",
-            "type": "locality"
-          },
-          "properties": {
-            "stopId": "10101100"
-          }
-        }
-      ],
-      "Infrastructures": [
-        {
-          "name": "200060:E1354",
-          "status": "INACTIVE",
-          "type": "ESCALATOR",
-          "infrastructureIds": [
-            {
-              "provider": "osm",
-              "id": "400098043"
-            }
-          ]
-        },
-        {
-          "name": "200060:E1353",
-          "status": "ACTIVE",
-          "type": "ESCALATOR",
-          "duration": "PT4M",
-          "infrastructureIds": [
-            {
-              "provider": "osm",
-              "id": "400098044"
-            }
-          ]
-        }
-      ]
-    },
-    "urlText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
-    "url": "https://transportnsw.info/alerts/details#/ems-83491",
-    "content": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777.",
-    "subtitle": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available"
-  },
-  {
-    "type": "infrastructure",
-    "id": "ems-83950",
-    "version": 1,
-    "priority": "low",
-    "timestamps": {
-      "creation": "2026-12-18T08:12:00Z",
-      "lastModification": "2026-12-18T08:12:00Z",
-      "availability": {
-        "from": "2026-12-11T11:02:00Z",
-        "isOpenEnd": true,
-        "to": "2500-12-31T00:00:00Z"
-      },
-      "validity": [
-        {
-          "from": "2026-12-18T08:12:00Z",
-          "isOpenEnd": true,
-          "to": "2500-12-31T00:00:00Z"
-        }
-      ],
-      "expiration": "2506-01-25T23:02:59Z"
-    },
-    "infoLinks": [
-      {
-        "urlText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
-        "url": "https://transportnsw.info/alerts/details#/ems-83950",
-        "content": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489.",
-        "subtitle": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
-        "smsText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
-        "speechText": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489."
-      }
-    ],
-    "properties": {
-      "announcementType": "liftsEscalators",
-      "publishToAreas": "1",
-      "appliesTo": "departingArriving",
-      "producerRef": "MENTZ-EMS",
-      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
-      "messageRef": "c3e8fafb-9625-57cd-a93f-dfe6c7684cff",
-      "EquipmentReason": "liftFailure",
-      "publisher": "ems.comm.addinfo",
-      "stopIDglobalID": "213010",
-      "providerCode": "TfNSW",
-      "smsText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
-      "speechText": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489."
-    },
-    "affected": {
-      "stops": [
-        {
-          "id": "213010",
-          "isGlobalId": true,
-          "name": "Summer Hill Station",
-          "type": "stop",
-          "parent": {
-            "id": "placeID:95303002:1",
-            "name": "Summer Hill",
-            "type": "locality"
-          },
-          "properties": {
-            "stopId": "10101210"
-          }
-        }
-      ],
-      "Infrastructures": [
-        {
-          "name": "213010:L89",
-          "status": "INACTIVE",
-          "type": "ELEVATOR",
-          "infrastructureIds": [
-            {
-              "provider": "osm",
-              "id": "3665481929"
-            }
-          ]
-        }
-      ]
-    },
-    "urlText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
-    "url": "https://transportnsw.info/alerts/details#/ems-83950",
-    "content": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489.",
-    "subtitle": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available"
   },
   {
     "type": "infrastructure",
@@ -584,6 +479,182 @@
     "url": "https://transportnsw.info/alerts/details#/ems-83799",
     "content": "At Macquarie Fields Station Lift 1 between the footbridge and Platform 1 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 4629 0845.",
     "subtitle": "Macquarie Fields Station Lift 1 between the footbridge and Platform 1 is not available"
+  },
+  {
+    "type": "infrastructure",
+    "id": "ems-83950",
+    "version": 1,
+    "priority": "low",
+    "timestamps": {
+      "creation": "2026-12-18T08:12:00Z",
+      "lastModification": "2026-12-18T08:12:00Z",
+      "availability": {
+        "from": "2026-12-11T11:02:00Z",
+        "isOpenEnd": true,
+        "to": "2500-12-31T00:00:00Z"
+      },
+      "validity": [
+        {
+          "from": "2026-12-18T08:12:00Z",
+          "isOpenEnd": true,
+          "to": "2500-12-31T00:00:00Z"
+        }
+      ],
+      "expiration": "2506-01-25T23:02:59Z"
+    },
+    "infoLinks": [
+      {
+        "urlText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
+        "url": "https://transportnsw.info/alerts/details#/ems-83950",
+        "content": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489.",
+        "subtitle": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
+        "smsText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
+        "speechText": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489."
+      }
+    ],
+    "properties": {
+      "announcementType": "liftsEscalators",
+      "publishToAreas": "1",
+      "appliesTo": "departingArriving",
+      "producerRef": "MENTZ-EMS",
+      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
+      "messageRef": "c3e8fafb-9625-57cd-a93f-dfe6c7684cff",
+      "EquipmentReason": "liftFailure",
+      "publisher": "ems.comm.addinfo",
+      "stopIDglobalID": "213010",
+      "providerCode": "TfNSW",
+      "smsText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
+      "speechText": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489."
+    },
+    "affected": {
+      "stops": [
+        {
+          "id": "213010",
+          "isGlobalId": true,
+          "name": "Summer Hill Station",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:95303002:1",
+            "name": "Summer Hill",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "10101210"
+          }
+        }
+      ],
+      "Infrastructures": [
+        {
+          "name": "213010:L89",
+          "status": "INACTIVE",
+          "type": "ELEVATOR",
+          "infrastructureIds": [
+            {
+              "provider": "osm",
+              "id": "3665481929"
+            }
+          ]
+        }
+      ]
+    },
+    "urlText": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available",
+    "url": "https://transportnsw.info/alerts/details#/ems-83950",
+    "content": "At Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9752 8489.",
+    "subtitle": "Summer Hill Station Lift 3 between the pedestrian tunnel and Grosvenor Cres is not available"
+  },
+  {
+    "type": "infrastructure",
+    "id": "ems-83491",
+    "version": 1,
+    "priority": "low",
+    "timestamps": {
+      "creation": "2026-12-13T10:39:00Z",
+      "lastModification": "2026-12-13T10:39:00Z",
+      "availability": {
+        "from": "2022-07-01T16:15:00Z",
+        "isOpenEnd": true,
+        "to": "2500-12-31T00:00:00Z"
+      },
+      "validity": [
+        {
+          "from": "2026-12-13T10:39:00Z",
+          "isOpenEnd": true,
+          "to": "2500-12-31T00:00:00Z"
+        }
+      ],
+      "expiration": "2506-01-21T01:30:59Z"
+    },
+    "infoLinks": [
+      {
+        "urlText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
+        "url": "https://transportnsw.info/alerts/details#/ems-83491",
+        "content": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777.",
+        "subtitle": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
+        "smsText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
+        "speechText": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777."
+      }
+    ],
+    "properties": {
+      "announcementType": "liftsEscalators",
+      "publishToAreas": "1",
+      "appliesTo": "departingArriving",
+      "producerRef": "MENTZ-EMS",
+      "deviceRef": "65c871c0fd234d87a5d8903b53da3927",
+      "messageRef": "5c38f1ae-d1f8-5b59-b443-b35d2f845ae8",
+      "EquipmentReason": "escalatorFailure",
+      "publisher": "ems.comm.addinfo",
+      "stopIDglobalID": "200060",
+      "providerCode": "TfNSW",
+      "smsText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
+      "speechText": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777."
+    },
+    "affected": {
+      "stops": [
+        {
+          "id": "200060",
+          "isGlobalId": true,
+          "name": "Central Station",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:95301001:1",
+            "name": "Sydney",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "10101100"
+          }
+        }
+      ],
+      "Infrastructures": [
+        {
+          "name": "200060:E1354",
+          "status": "INACTIVE",
+          "type": "ESCALATOR",
+          "infrastructureIds": [
+            {
+              "provider": "osm",
+              "id": "400098043"
+            }
+          ]
+        },
+        {
+          "name": "200060:E1353",
+          "status": "ACTIVE",
+          "type": "ESCALATOR",
+          "duration": "PT4M",
+          "infrastructureIds": [
+            {
+              "provider": "osm",
+              "id": "400098044"
+            }
+          ]
+        }
+      ]
+    },
+    "urlText": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available",
+    "url": "https://transportnsw.info/alerts/details#/ems-83491",
+    "content": "At Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is temporarily out of service.\n\nIf you need help, ask staff or phone 02 9379 1777.",
+    "subtitle": "Central Station Escalator 3 between the concourse and the southern end of Platforms 24 & 25 is not available"
   },
   {
     "type": "infrastructure",
